@@ -1,0 +1,7 @@
+E:\Shri\Websites\Shripavanb\Main\ShriTech\obj\Debug\net8.0\PubTmp\Out\ShriTech.exe
+E:\Shri\Websites\Shripavanb\Main\ShriTech\obj\Debug\net8.0\PubTmp\Out\appsettings.Development.json
+E:\Shri\Websites\Shripavanb\Main\ShriTech\obj\Debug\net8.0\PubTmp\Out\appsettings.json
+E:\Shri\Websites\Shripavanb\Main\ShriTech\obj\Debug\net8.0\PubTmp\Out\ShriTech.dll
+E:\Shri\Websites\Shripavanb\Main\ShriTech\obj\Debug\net8.0\PubTmp\Out\ShriTech.deps.json
+E:\Shri\Websites\Shripavanb\Main\ShriTech\obj\Debug\net8.0\PubTmp\Out\ShriTech.runtimeconfig.json
+E:\Shri\Websites\Shripavanb\Main\ShriTech\obj\Debug\net8.0\PubTmp\Out\ShriTech.pdb
